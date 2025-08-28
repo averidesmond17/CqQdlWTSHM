@@ -1,0 +1,30 @@
+```python
+import random
+
+# Generate a random list of numbers
+numbers = [random.randint(1, 100) for _ in range(10)]
+
+# Sort the list in descending order
+numbers.sort(reverse=True)
+
+# Print the sorted list
+print(numbers)
+
+# Calculate the sum of all numbers in the list
+total = sum(numbers)
+
+# Print the total sum
+print("Total sum:", total)
+
+# Check if the total sum is greater than 500
+if total > 500:
+    print("The total sum is greater than 500")
+else:
+    print("The total sum is less than or equal to 500")
+
+# Generate a random number between 1 and 10
+random_num = random.randint(1, 10)
+
+# Print the random number
+print("Random number:", random_num)
+```
